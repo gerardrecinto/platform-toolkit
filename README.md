@@ -1,5 +1,7 @@
 # platform-toolkit
 
+**Live site:** [https://gerardrecinto.github.io/platform-toolkit/](https://gerardrecinto.github.io/platform-toolkit/)
+
 ![CI](https://github.com/gerardrecinto/platform-toolkit/actions/workflows/ci.yml/badge.svg)
 ![Release](https://github.com/gerardrecinto/platform-toolkit/actions/workflows/release.yml/badge.svg)
 ![Python](https://img.shields.io/badge/Python-3.12%2B-blue?logo=python&logoColor=white)
